@@ -28,7 +28,7 @@ export function HomeScreen() {
       navigation as unknown as { addListener?: (t: string, cb: () => void) => () => void }
     ).addListener?.('focus', () => {
       if (focusedOnce.current) {
-        q0.refetch();
+        void q0.refetch();
       }
       focusedOnce.current = true;
     });
@@ -47,7 +47,7 @@ export function HomeScreen() {
           <RefreshControl
             refreshing={q0.isRefetching}
             onRefresh={() => {
-              q0.refetch();
+              void q0.refetch();
             }}
             tintColor="#ffffff"
           />
