@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "FitnessPrograms",
+    "slug": "fitnessprograms",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "scheme": "fitnessprograms",
+    "splash": {
+      "backgroundColor": "#0f0f10",
+      "image": "./assets/splash.png",
+      "resizeMode": "cover"
+    },
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "edgeToEdgeEnabled": true
+    },
+    "plugins": [
+      "./plugins/with-worklets-pairing.js"
+    ]
+  }
+}

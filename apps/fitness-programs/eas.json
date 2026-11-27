@@ -1,0 +1,15 @@
+{
+  "build": {
+    "dev": {
+      "developmentClient": false,
+      "distribution": "internal",
+      "channel": "dev",
+      "env": {
+        "APP_VARIANT": "dev",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndqdnBqeXZ5YXZ5YXB2cnJtdmpxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTI2Mzc3ODMsImV4cCI6MjEwODIxMzc4M30.AMsthWzDahaByNPmOMYLB8SJtn0o649cCkRtrFr3yLs",
+        "EXPO_PUBLIC_SUPABASE_DB_SCHEMA": "symplr_40e052eb_ddad_4cb4_8511_14277574b27e",
+        "EXPO_PUBLIC_SUPABASE_URL": "https://wjvpjyvyavyapvrrmvjq.supabase.co"
+      }
+    }
+  }
+}
