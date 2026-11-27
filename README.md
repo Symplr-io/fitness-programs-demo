@@ -34,8 +34,9 @@ Open **[symplr.io/demo/fitness-programs](https://symplr.io/demo/fitness-programs
 
 1. The page opens on the app's Blueprint, the map of its screens in Symplr.io. Click a screen to see what is on it.
 2. Press **Run** to use the app itself.
-3. On the log-in screen, type `demo@symplr.io` and any password, then tap **Log In**. The design's log-in
-   only leads on to Home: it checks no account.
+3. Tap **Log In**, then **Already have an account? Log In** at the bottom of the sign-up screen.
+   Type `demo@symplr.io` and any password, then tap **Log In**. The design's log-in only leads on to
+   Home: it checks no account.
 
 Browse the workout programs, open a program's weekly schedule, and look at the progress and profile screens.
 **Build your own with Symplr** gives you a copy of the app to change, once you sign up.
